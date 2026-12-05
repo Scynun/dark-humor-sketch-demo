@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dark Humor Sketch Writer — Sample Demo</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #e5e7eb; background: #111827; line-height: 1.6; }
+  .banner { background: #991b1b; color: #fff; text-align: center; padding: 10px 16px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; letter-spacing: 1px; font-size: 14px; }
+  .banner small { display: block; font-weight: normal; letter-spacing: 0; font-size: 12px; opacity: .9; }
+  header { max-width: 860px; margin: 0 auto; padding: 48px 20px 24px; text-align: center; }
+  header h1 { font-size: 36px; line-height: 1.2; color: #f9fafb; }
+  header h1 em { color: #fbbf24; font-style: normal; }
+  header p.lede { font-family: Arial, Helvetica, sans-serif; font-size: 17px; color: #9ca3af; margin-top: 14px; max-width: 680px; margin-left: auto; margin-right: auto; }
+  .meta { font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #6b7280; margin-top: 12px; }
+  main { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; }
+  section { margin-top: 44px; }
+  h2 { font-size: 24px; color: #f9fafb; border-bottom: 2px solid #f59e0b; padding-bottom: 8px; margin-bottom: 18px; }
+  h3 { font-size: 18px; color: #fbbf24; margin-bottom: 6px; }
+  .card { background: #1f2937; border: 1px solid #374151; border-radius: 10px; padding: 22px; margin-bottom: 24px; }
+  .card p { font-size: 15px; color: #d1d5db; margin-bottom: 10px; }
+  .tag { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; color: #fbbf24; }
+  .logline { font-style: italic; font-size: 17px; color: #f3f4f6; margin: 12px 0 4px; }
+  .guard { font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #9ca3af; border-left: 3px solid #f59e0b; padding-left: 12px; margin-top: 12px; }
+  .script { background: #fff; color: #111827; border-radius: 10px; padding: 36px 40px; font-family: 'Courier New', Courier, monospace; font-size: 15px; line-height: 1.5; }
+  .script .title { text-align: center; font-weight: bold; font-size: 18px; margin-bottom: 4px; }
+  .script .subtitle { text-align: center; color: #4b5563; margin-bottom: 24px; }
+  .script .heading { font-weight: bold; text-transform: uppercase; margin-top: 18px; }
+  .script .action { margin-top: 8px; }
+  .script .char { text-transform: uppercase; margin: 14px 0 0 140px; }
+  .script .paren { margin: 0 0 0 110px; }
+  .script .dialogue { margin: 0 40px 0 100px; }
+  .script .trans { text-align: right; font-weight: bold; margin-top: 18px; }
+  @media (max-width: 720px) {
+    .script { padding: 24px 18px; }
+    .script .char { margin-left: 60px; }
+    .script .paren { margin-left: 40px; }
+    .script .dialogue { margin: 0 10px 0 40px; }
+  }
+  table { width: 100%; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size: 14px; }
+  th { text-align: left; color: #fbbf24; border-bottom: 1px solid #4b5563; padding: 8px 10px; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+  td { border-bottom: 1px solid #374151; padding: 10px; vertical-align: top; color: #d1d5db; }
+  td:first-child { font-weight: bold; color: #f9fafb; white-space: nowrap; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 720px) { .steps { grid-template-columns: 1fr; } }
+  .step { background: #1f2937; border: 1px solid #374151; border-radius: 10px; padding: 20px; }
+  .step .num { font-family: Arial, Helvetica, sans-serif; font-size: 28px; font-weight: bold; color: #f59e0b; }
+  .step h3 { margin-top: 6px; }
+  .step p { font-size: 15px; color: #d1d5db; }
+  .deliver { background: #1f2937; border: 1px solid #374151; border-radius: 10px; padding: 22px; }
+  .deliver ul { padding-left: 20px; font-size: 15px; color: #d1d5db; }
+  .deliver li { margin-bottom: 8px; }
+  .deliver li b { color: #f9fafb; }
+  footer { text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #6b7280; padding: 24px 20px 40px; max-width: 860px; margin: 0 auto; }
+  footer a { color: #fbbf24; }
+</style>
+</head>
+<body>
+<div class="banner">SAMPLE DEMO — illustrative example only, no real client data<small>Prepared for Freelancer project 40840293 · Dark Humor Sketch Writer Needed -- 2</small></div>
+
+<header>
+  <h1>Dark, satirical, and <em>exactly</em> three minutes long.</h1>
+  <p class="lede">One complete original sketch below — screenplay format, shot list, and cue sheet — so you can judge the voice, the timing, and the punchline before awarding.</p>
+  <p class="meta">Screenplay format · Shot list with angles &amp; key beats · License-free music / SFX cues · First draft in 4 days · One revision round included</p>
+</header>
+
+<main>
+  <section>
+    <h2>The sample sketch</h2>
+    <div class="card">
+      <span class="tag">Original sketch · ~3 minutes · 2 actors, 1 location (plus a phone call)</span>
+      <p class="logline">"Hold Music" — A man killed by a falling piano discovers the afterlife runs on a call center, and his file has a typo.</p>
+      <p>Premise: the afterlife is a bureaucracy. The joke is never the death — it is the paperwork. Setup, escalation, punchline, and a button at the end.</p>
+      <p class="guard">Tone guardrails, as in your brief: dark and satirical with a macabre wink. No hate speech, no gore for its own sake, no real people, no slurs. Every joke targets institutions and bad luck — never a person or a group.</p>
+    </div>
+
+    <div class="script">
+      <div class="title">"HOLD MUSIC"</div>
+      <div class="subtitle">A short sketch · approx. 3 minutes</div>
+
+      <div class="heading">FADE IN:</div>
+
+      <div class="heading">INT. WAITING ROOM - ETERNITY - DAY</div>
+      <div class="action">White walls. White chairs. A white water cooler that gurgles, forever. A sign reads: "WELCOME TO THE AFTERLIFE. PLEASE TAKE A NUMBER."</div>
+      <div class="action">DAVE (38), in a bathrobe, holding a damp towel and a number ticket that reads "4,096,113", stares at the sign.</div>
+      <div class="action">A tinny SPEAKER crackles overhead.</div>
+
+      <div class="char">SPEAKER (V.O.)</div>
+      <div class="dialogue">Now serving number... four million, ninety-six thousand, one hundred and twelve.</div>
+
+      <div class="char">DAVE</div>
+      <div class="paren">(quietly)</div>
+      <div class="dialogue">I'm only off by one.</div>
+
+      <div class="action">He looks around. Nobody else is here. He sighs, pulls out his phone. No signal. He dials anyway.</div>
+
+      <div class="char">DAVE (CONT'D)</div>
+      <div class="paren">(into phone)</div>
+      <div class="dialogue">Hi, yes, I'm calling about my file? I died this morning, and I think there may have been a mistake.</div>
+
+      <div class="heading">INT. CALL CENTER - HEAVEN - CONTINUOUS</div>
+      <div class="action">GARY (ageless, headset, suspiciously cheerful) spins in his chair, surrounded by clouds and motivational posters. One reads: "EVERY DAY IS A GIFT (NON-REFUNDABLE)."</div>
+
+      <div class="char">GARY</div>
+      <div class="paren">(into headset)</div>
+      <div class="dialogue">Afterlife Helpline, this is Gary! How may I direct your soul today?</div>
+
+      <div class="char">DAVE (V.O.)</div>
+      <div class="paren">(filtered)</div>
+      <div class="dialogue">Hi Gary. Dave Miller. I was hit by a piano this morning.</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">A piano! Classic. Was it a grand?</div>
+
+      <div class="char">DAVE (V.O.)</div>
+      <div class="dialogue">It was a baby grand, Gary. It fell off a truck.</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">Oh, that's a paperwork piano, then. Let me pull up your file...</div>
+
+      <div class="action">Gary types. His screen reads: DAVE MILLER — EXPECTED DEPARTURE: AGE 92.</div>
+
+      <div class="char">GARY (CONT'D)</div>
+      <div class="dialogue">Okay, Dave, I have good news and bad news. Good news: you're not supposed to be dead for another fifty-four years. Bad news: the piano was meant for your neighbor.</div>
+
+      <div class="char">DAVE (V.O.)</div>
+      <div class="dialogue">My neighbor? Mr. Henderson?</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">Yep! Mr. Henderson, 92, overdue by eleven years. The piano was his. It just... took a wrong turn.</div>
+
+      <div class="char">DAVE (V.O.)</div>
+      <div class="dialogue">A piano took a wrong turn.</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">It happens more than you'd think. Pianos are terrible with directions.</div>
+
+      <div class="heading">INTERCUT - WAITING ROOM / CALL CENTER</div>
+
+      <div class="char">DAVE</div>
+      <div class="dialogue">So can you fix it? Send me back?</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">Oh, absolutely. We just need Form 27-B, "Accidental Death Reversal Request." It's a short form. Nineteen pages.</div>
+
+      <div class="char">DAVE</div>
+      <div class="dialogue">Nineteen pages is not short, Gary.</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">It is by our standards! Then we process it, and the queue is currently running at about... fifty-four years.</div>
+
+      <div class="char">DAVE</div>
+      <div class="dialogue">Fifty-four years. That's exactly how long I was supposed to live.</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">Funny how that works out. The universe has a sense of humor — it's just not a very good one.</div>
+
+      <div class="char">DAVE</div>
+      <div class="dialogue">Can I speak to a manager?</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">You are the manager, Dave.</div>
+
+      <div class="char">DAVE</div>
+      <div class="dialogue">What?</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">Congratulations! The Afterlife is understaffed, so every soul who arrives by administrative error gets promoted. Your first shift starts Monday. Eternity is long, but the coffee's free.</div>
+
+      <div class="char">DAVE</div>
+      <div class="paren">(beat)</div>
+      <div class="dialogue">Is the coffee good?</div>
+
+      <div class="char">GARY</div>
+      <div class="dialogue">It's decaf, Dave. Forever.</div>
+
+      <div class="action">Dave stares into the middle distance.</div>
+
+      <div class="char">DAVE</div>
+      <div class="dialogue">You know what, Gary? The piano had the right idea.</div>
+
+      <div class="char">GARY</div>
+      <div class="paren">(cheerful)</div>
+      <div class="dialogue">Hold music will now play while you process that. Please note: the hold music is also forever.</div>
+
+      <div class="action">MUSIC: a gentle, endless saxophone.</div>
+
+      <div class="trans">SMASH CUT TO BLACK.</div>
+
+      <div class="action">TITLE CARD: "HOLD MUSIC — please hold. Eternity is experiencing higher than normal call volumes."</div>
+
+      <div class="heading">END.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Shot list — "Hold Music" (one page, 12 shots, 3:00)</h2>
+    <div class="card">
+      <table>
+        <tr><th>#</th><th>Time</th><th>Shot</th><th>Action / key beat</th></tr>
+        <tr><td>1</td><td>0:00–0:12</td><td>Wide, static</td><td>Empty white waiting room. Dave enters frame, takes ticket, reads the sign. Establishes the joke: eternity is a waiting room.</td></tr>
+        <tr><td>2</td><td>0:12–0:16</td><td>Close-up</td><td>Ticket: "4,096,113". Speaker announces 4,096,112. Dave: "I'm only off by one."</td></tr>
+        <tr><td>3</td><td>0:16–0:24</td><td>Medium</td><td>Dave dials his phone. No signal bars — he dials anyway. The call connects. Beat of surprise.</td></tr>
+        <tr><td>4</td><td>0:24–0:34</td><td>Wide, slow push-in</td><td>Call center in the clouds. Gary spins in his chair. Motivational poster readable: "EVERY DAY IS A GIFT (NON-REFUNDABLE)."</td></tr>
+        <tr><td>5</td><td>0:34–0:40</td><td>Close-up (screen)</td><td>Gary's monitor: "DAVE MILLER — EXPECTED DEPARTURE: AGE 92." The typo, on screen, no explanation needed.</td></tr>
+        <tr><td>6</td><td>0:40–1:15</td><td>Split / alternating close-ups</td><td>Phone conversation. Gary's cheer vs. Dave's flat disbelief. Punchline beat: "A piano took a wrong turn."</td></tr>
+        <tr><td>7</td><td>1:15–1:35</td><td>Medium, Dave</td><td>"So can you fix it?" Form 27-B revealed: nineteen pages. Dave: "Nineteen pages is not short, Gary."</td></tr>
+        <tr><td>8</td><td>1:35–1:50</td><td>Close-up, Gary</td><td>"The queue is currently running at about... fifty-four years." Gary smiles. Dave does the math in silence.</td></tr>
+        <tr><td>9</td><td>1:50–2:15</td><td>Alternating mediums</td><td>"Can I speak to a manager?" — "You are the manager, Dave." Promotion reveal; Gary's congratulations land like a verdict.</td></tr>
+        <tr><td>10</td><td>2:15–2:30</td><td>Close-up, Dave</td><td>"Is the coffee good?" — "It's decaf, Dave. Forever." Dave stares into the middle distance.</td></tr>
+        <tr><td>11</td><td>2:30–2:40</td><td>Wide, both rooms</td><td>"The piano had the right idea." Hold music begins. Saxophone, gentle, endless.</td></tr>
+        <tr><td>12</td><td>2:40–3:00</td><td>Black + title card</td><td>"HOLD MUSIC — please hold. Eternity is experiencing higher than normal call volumes." Saxophone holds to the end.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Music / SFX cue sheet — license-free cues only</h2>
+    <div class="card">
+      <table>
+        <tr><th>Cue</th><th>Time</th><th>Sound</th><th>Notes</th></tr>
+        <tr><td>1</td><td>0:00</td><td>Ambience: waiting-room hum + water-cooler gurgle (loop)</td><td>Low, barely there. The room should feel like a doctor's office that never ends.</td></tr>
+        <tr><td>2</td><td>0:12</td><td>SFX: overhead speaker ding</td><td>Single clean ding before the announcement. License-free.</td></tr>
+        <tr><td>3</td><td>0:24</td><td>Music: soft harp pad under Gary's intro</td><td>Gentle, heavenly, slightly too cheerful. Fades out by 0:40.</td></tr>
+        <tr><td>4</td><td>0:34</td><td>SFX: keyboard typing + soft error chime</td><td>The chime lands on "AGE 92" — the file disagrees with reality.</td></tr>
+        <tr><td>5</td><td>1:15</td><td>SFX: printer whirr</td><td>Form 27-B prints itself. Nineteen pages, one very long whirr.</td></tr>
+        <tr><td>6</td><td>2:05</td><td>Music: hold-music saxophone begins, low</td><td>Smooth-jazz loop, license-free. Starts under "decaf, Dave. Forever."</td></tr>
+        <tr><td>7</td><td>2:30</td><td>Music: saxophone swells to full</td><td>Takes over the scene. The joke is now the soundtrack.</td></tr>
+        <tr><td>8</td><td>2:40</td><td>SFX: distant phone ringing, unanswered</td><td>Under the title card. Someone else is calling in. It never gets answered.</td></tr>
+        <tr><td>9</td><td>2:58</td><td>SFX: single piano note</td><td>One note, then silence. Not the piano.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>How I work</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Brainstorm the premise</h3>
+        <p>We pick the idea together first. I can pitch three premises and you choose the one you like — or we start straight from your next idea.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>First draft in 4 days</h3>
+        <p>A complete script in screenplay format (Final Draft, Celtx, or clean Google Doc), plus a one-page shot list and a cue sheet using only license-free or original cues.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Refine together</h3>
+        <p>One revision round included to tighten timing and punchlines until the sketch is tight. Happy to continue on a rolling basis after the first one lands.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What you get, per sketch</h2>
+    <div class="deliver">
+      <ul>
+        <li><b>Complete script in screenplay format</b> — 2–4 minutes, scene headings, action, dialogue, with jokes building to a clear punchline.</li>
+        <li><b>One-page shot list / simple storyboard</b> — camera angles and key beats for every shot.</li>
+        <li><b>Music / SFX cue sheet</b> — license-free or original cues only, timed to the script.</li>
+        <li><b>Dark, satirical voice</b> — a macabre wink, no hate speech, no gore for its own sake, within YouTube's community guidelines.</li>
+        <li><b>First draft in 4 days</b> — one revision round included.</li>
+        <li><b>Rolling commissions</b> — treat sketch #1 as a paid trial; if it works, we keep going.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Sample demo prepared for Freelancer project 40840293 — Dark Humor Sketch Writer Needed -- 2.<br>
+  All names, characters, and sketches on this page are original and illustrative, not real client work.<br>
+  Live demo: <a href="https://scynun.github.io/dark-humor-sketch-demo/">scynun.github.io/dark-humor-sketch-demo</a>
+</footer>
+</body>
+</html>
